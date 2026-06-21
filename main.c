@@ -10,7 +10,6 @@ int main()
     printf("2. Subtraction\n");
     printf("3. Multiplication\n");
     printf("4. Division\n");
-    fflush(stdout);
 
     printf("Enter your choice: ");
     scanf("%d", &choice);
